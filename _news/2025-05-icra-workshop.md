@@ -6,7 +6,7 @@ inline: true
 related_posts: false
 ---
 
-🥈 I received the **Best Presentation Award (2nd Prize)** for our work “[Contact-Aware Gait Refinement via Personalized Rigging]({{ '/assets/pdf/2025ICRAWorkshop_gait.pdf' | relative_url }})” at the [ICRA 2025 Workshop on Enhancing Human Mobility](https://sites.google.com/andrew.cmu.edu/icra2025-vision-wearable-robot)! <a href="{{ '/assets/img/news/2025-icra-workshop-award.jpg' | relative_url }}" class="text-nowrap" data-toggle="modal" data-target="#icra-award-photo" aria-haspopup="dialog">📷 Photo</a>
+🥈 I received the **Best Presentation Award (2nd Prize)** for our work “Contact-Aware Gait Refinement via Personalized Rigging” at the [ICRA 2025 Workshop on Enhancing Human Mobility](https://sites.google.com/andrew.cmu.edu/icra2025-vision-wearable-robot)! <a href="{{ '/assets/img/news/2025-icra-workshop-award.jpg' | relative_url }}" class="text-nowrap" data-toggle="modal" data-target="#icra-award-photo" aria-haspopup="dialog">📷 Photo</a>
 
 <div class="modal fade" id="icra-award-photo" tabindex="-1" aria-label="ICRA 2025 workshop award photo" aria-hidden="true">
   <div class="modal-dialog modal-dialog-centered modal-xl">
