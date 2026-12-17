@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-:tada: Our paper "Learning Social Navigation from Positive and Negative Demonstrations and Rule-Based Specifications" (PioneeR) has been accepted to ICRA 2026! See you in Vienna! 
+:tada: Our paper "[Learning Social Navigation from Positive and Negative Demonstrations and Rule-Based Specifications](https://chanwookim971024.github.io/PioneeR/)" (PioneeR) has been accepted to ICRA 2026! See you in Vienna!
