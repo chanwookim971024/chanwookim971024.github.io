@@ -2,6 +2,45 @@
 ---
 @string{aps = {American Physical Society,}}
 
+@article{cha2026feel,
+      author={Cha, Junha and Kim, Chanwoo and Park, Kisang and Jang, Yeoncheol and Kim, Doyoung and Kim, Seungmin and Lee, Kyungjae and Choi, Sungjoon},
+      title={Proprioceptive Finger Force Estimation for Reliable Box Manipulation},
+      journal={arXiv preprint arXiv:2610.38351},
+      abbr={arXiv2026},
+      year={2026},
+      abstract={How can a robot grasp a box firmly enough to move it without crushing it? We introduce FEEL, a method that estimates the force on each finger from the robot's own joint signals. A mixture density network learns to correct a calibrated virtual spring model and estimates uncertainty in the correction. This approach lets the robot adjust each finger independently without contact sensors at deployment. Across ten fingers and forces from 0 to 20 N, the mean root mean square error was 0.251 N. In ten pick-and-place trials, force feedback increased the number of boxes placed without damage from seven to ten.},
+      pdf={https://arxiv.org/pdf/2610.38351},
+      website={https://finger-force-estimation.pages.dev/},
+      preview={2026arXiv_feel.gif},
+      selected={true},
+}
+
+@article{jeong2026trhi,
+      author={Jeong, Taemoon and Ma, Junghyeon and Kim, Chanwoo and Min, Junha and Bang, Yunseong and Park, Jeongeun and Choi, Sungjoon and Park, Kyungseo},
+      title={Temporally Decoupled Touch-Responsive Humanoid Interaction with Interruptible Motion Execution},
+      journal={IEEE-RAS International Conference on Humanoid Robots (Humanoids)},
+      abbr={Humanoids2026},
+      year={2026},
+      abstract={A humanoid performing a gesture needs to respond quickly to touch while it determines how to continue moving. We separate the fast tactile control loop from slower updates that classify the touch and locate people in the scene. At 200 Hz, the tactile loop can request a pause or interruption. The motion controller can then switch to a new behavior at the next suitable point in the motion. In a study with 20 participants and four types of touch, the system selected the intended transition in 55 of 60 trials. No collisions between participants and the robot were observed during these trials.},
+      pdf={https://tmjeong1103.github.io/TRHI/static/paper/trhi-paper.pdf},
+      website={https://tmjeong1103.github.io/TRHI/},
+      preview={2026Humanoids_trhi.gif},
+      selected={true},
+}
+
+@article{park2026nfg,
+      author={Park, Kisang and Kim, Chanwoo and Lee, Kyungjae and Choi, Sungjoon},
+      title={Natural Functional Gradients for Smooth Trajectory Optimization},
+      journal={Robotics: Science and Systems (RSS)},
+      abbr={RSS2026},
+      year={2026},
+      abstract={Planning smooth robot motions through narrow gaps is difficult because even small changes to a trajectory can cause collisions. We optimize trajectories directly in function space using natural functional gradients. Smooth Gaussian perturbations let us control the regularity of the motion independently of how finely time is discretized. A Monte Carlo estimator uses only trajectory costs, so the optimizer can work with collision checkers and simulators that do not provide analytic gradients. In constrained manipulation tasks, our method found feasible trajectories more often and produced smoother motions than the planning and optimization methods we compared against.},
+      pdf={https://arxiv.org/pdf/2605.28202},
+      website={https://kisangpark.github.io/natural-functional-gradient/},
+      preview={2026RSS_nfg.gif},
+      selected={true},
+}
+
 @article{kim2026learn,
       author={Kim, Chanwoo and Yoon, Jihwan and Kim, Hyeonseong and Jeong, Taemoon and Yoo, Changwoo and Lee, Seungbeen and Byeon, Soohwan and Chung, Hoon and Pan, Matthew and Oh, Jean and Lee, Kyungjae and Choi, Sungjoon},
       title={Learning Social Navigation from Positive and Negative Demonstrations and Rule-Based Specifications},
@@ -53,6 +92,21 @@
       pdf={https://arxiv.org/abs/2502.12602},
       website={https://zerotohero7886.github.io/dyn-r2h-handover/},
       preview={2025ICRA_dyn.gif},
+      selected={true},
+}
+
+@inproceedings{kim2025gait,
+      author={Kim, Chanwoo and Chai, Yoonbyung and Jeong, Taemoon and Lee, Kyungjae and Choi, Sungjoon},
+      title={Contact-Aware Gait Refinement via Personalized Rigging},
+      booktitle={ICRA Workshop on Enhancing Human Mobility: From Computer Vision-Based Motion Tracking to Wearable Assistive Robot Control},
+      abbr={ICRA WS 2025},
+      year={2025},
+      abstract={Accurate human gait visualization is essential for exoskeleton-based rehabilitation, robotics-assisted training, and biomechanical studies. While video-based pose estimation offers accessibility, it often introduces artifacts such as foot slipping, ground penetration, and inconsistent limb proportions. Moreover, purely kinematic skeletons frequently overlook physical feasibility, limiting utility in practical applications. We propose a two-stage motion refinement pipeline that (1) personalizes a rig based on user-specific anthropometrics and joint limits, and (2) enforces realistic foot-ground contact via optimization. Experiments show that our method effectively reduces foot-slip artifacts, respects collision constraints, and preserves anatomically valid motions. Although focused on kinematics, the framework supports future integration of mass, inertia, and collision modeling.},
+      award_name={Award},
+      award={Best Presentation Award (2nd Prize) at the ICRA 2025 Workshop on Enhancing Human Mobility.},
+      pdf={2025ICRAWorkshop_gait.pdf},
+      video={/assets/video/2025ICRAWorkshop_gait.mp4},
+      preview={2025ICRAWorkshop_gait.gif},
       selected={true},
 }
 
